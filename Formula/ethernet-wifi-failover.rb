@@ -2,8 +2,9 @@ class EthernetWifiFailover < Formula
   desc "Prefer Ethernet on macOS and fall back to Wi-Fi during internet outages"
   homepage "https://github.com/jmbenedetto/ethernet-wifi-failover"
   url "https://github.com/jmbenedetto/ethernet-wifi-failover.git",
-      revision: "2e492fa39a05b73d2f31ac4e254335fda101b23c"
-  version "0.1.0"
+      tag:      "v0.1.0",
+      revision: "3aafec626870a848d5a22558e3af966a522edc0c"
+  license "MIT"
 
   depends_on macos: :ventura
 
@@ -19,7 +20,7 @@ class EthernetWifiFailover < Formula
       List network devices with: ethernet-wifi-failover --list
       The command is a read-only monitor. The switcher is in #{opt_libexec}/switch.
       Homebrew never activates a privileged network service. For active mode,
-      review the templates in #{opt_pkgshare} and the private project's README.
+      review the templates in #{opt_pkgshare} and the project's README.
       After an upgrade, deploy the verified switcher to its root-owned location.
       Do not run a root daemon directly from a user-writable Homebrew prefix.
     EOS

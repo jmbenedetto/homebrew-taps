@@ -18,7 +18,7 @@ cask "jmbenedetto/taps/vial"
 
 ## Ethernet Wi-Fi Failover
 
-This macOS formula builds from a pinned revision of a **private repository**. It requires Git read access to the source over HTTPS, macOS Ventura or later, and Apple Command Line Tools. Tapping this public repository does not grant source access.
+This formula builds [Ethernet Wi-Fi Failover](https://github.com/jmbenedetto/ethernet-wifi-failover) from its public MIT-licensed release. It requires macOS Ventura or later and Apple Command Line Tools.
 
 ```sh
 brew install jmbenedetto/taps/ethernet-wifi-failover

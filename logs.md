@@ -1,6 +1,6 @@
 # Change log
 
-- 2026-12-31: Added the Ethernet Wi-Fi Failover formula for macOS, pinned to the initial private source release. Documented installation, upgrades and the separate administrator deployment step.
+- 2026-12-31: Added the Ethernet Wi-Fi Failover formula for macOS, pinned to the public MIT-licensed release v0.1.0. Documented installation, upgrades and the separate administrator deployment step.
 
 - 2026-09-14: Removed the deprecated `verified:` URL argument from `happier`.
 - 2026-09-14: Removed the unused `clicky` cask and its README and CI audit references.
