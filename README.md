@@ -26,7 +26,9 @@ ethernet-wifi-failover --list
 brew test jmbenedetto/taps/ethernet-wifi-failover
 ```
 
-Use `brew upgrade jmbenedetto/taps/ethernet-wifi-failover` for new packaged versions. The command on PATH is read-only. The formula also installs a switcher in `libexec` and launchd templates under `share/ethernet-wifi-failover` in its prefix.
+Use `brew upgrade jmbenedetto/taps/ethernet-wifi-failover` for new packaged versions. Monitor commands are read-only. The formula stages the switcher and updater in `libexec`, with launchd templates under `share/ethernet-wifi-failover` in its prefix.
+
+For an existing system service, compare builds with `ethernet-wifi-failover deploy --check`. After the [one-time administrator setup](https://github.com/jmbenedetto/ethernet-wifi-failover#51-one-time-setup), run `ethernet-wifi-failover deploy` as the normal user. A changed switcher needs administrator approval and an independently verified SHA-256. Never run a Homebrew binary with sudo.
 
 Installation and upgrades do not change network settings or start a privileged service. For active use, follow the [deployment instructions](https://github.com/jmbenedetto/ethernet-wifi-failover#4-supervised-use) to deploy a verified, root-owned copy. Keep the machine-specific configuration outside the Cellar. Do not point a root LaunchDaemon at a user-writable Homebrew executable.
 
