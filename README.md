@@ -1,6 +1,6 @@
 # JMB Homebrew Tap
 
-Personal Homebrew casks for applications that are not available from an appropriate official tap.
+Personal Homebrew formulae and casks for macOS.
 
 ## Usage
 
@@ -15,6 +15,20 @@ In a Brewfile:
 tap "jmbenedetto/taps"
 cask "jmbenedetto/taps/vial"
 ```
+
+## Ethernet Wi-Fi Failover
+
+This formula builds [Ethernet Wi-Fi Failover](https://github.com/jmbenedetto/ethernet-wifi-failover) from its public MIT-licensed release. It requires macOS Ventura or later and Apple Command Line Tools.
+
+```sh
+brew install jmbenedetto/taps/ethernet-wifi-failover
+ethernet-wifi-failover --list
+brew test jmbenedetto/taps/ethernet-wifi-failover
+```
+
+Use `brew upgrade jmbenedetto/taps/ethernet-wifi-failover` for new packaged versions. The command on PATH is read-only. The formula also installs a switcher in `libexec` and launchd templates under `share/ethernet-wifi-failover` in its prefix.
+
+Installation and upgrades do not change network settings or start a privileged service. For active use, follow the [deployment instructions](https://github.com/jmbenedetto/ethernet-wifi-failover#4-supervised-use) to deploy a verified, root-owned copy. Keep the machine-specific configuration outside the Cellar. Do not point a root LaunchDaemon at a user-writable Homebrew executable.
 
 ## Casks
 
